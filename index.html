@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808"><meta name="description" content="BEHNIA — Official Artist Website">
+<title>BEHNIA — Official</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&family=DM+Sans:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain"></div><div class="cursor-glow"></div>
+<header class="nav"><a class="logo" href="#home"><b>B</b><span>BEHNIA<span class="red">.</span></span></a>
+<nav id="nav"><a href="#music">آهنگ‌ها</a><a href="#about">درباره من</a><a href="#visuals">گالری</a></nav>
+<a class="nav-cta" href="#music">PLAY THE SOUND <span>↗</span></a><button class="hamb" id="hamb">☰</button></header>
+<main>
+<section class="hero" id="home"><div class="hero-bg"></div><div class="hero-overlay"></div>
+<div class="hero-copy"><div class="kicker"><i></i> THE OFFICIAL ARTIST EXPERIENCE</div><div class="hero-title-wrap"><span class="hero-vertical">BEHNIA / MUSIC / 2026</span><h1>بهنیا<span class="red">.</span></h1></div>
+<p class="hero-line">هر صدا، یک داستان؛ هر آهنگ، یک جهان.</p><p class="hero-desc">به دنیای موسیقی بهنیا خوش آمدی. تازه‌ترین صداها، لحظه‌ها و انتشارها را از اینجا دنبال کن.</p>
+<div class="hero-buttons"><a class="solid-btn" href="#music"><span>▶</span> ورود به دنیای موسیقی</a><a class="under-btn" href="#about">کشف داستان بهنیا <b>←</b></a></div>
+<div class="hero-stats"><div><b>01</b><small>ARTIST</small></div><i></i><div><b>∞</b><small>FEELINGS</small></div></div></div>
+<div class="hero-side">TURN IT UP <span>✳</span></div><div class="hero-bottom"><span>SCROLL TO EXPLORE</span><b></b><span>01 — 03</span></div>
+</section>
+<section class="ticker"><div>BEHNIA <span>✳</span> MUSIC IS A FEELING <span>✳</span> LISTEN LOUD <span>✳</span> BEHNIA <span>✳</span> MUSIC IS A FEELING <span>✳</span> LISTEN LOUD <span>✳</span></div></section>
+<section class="section music" id="music"><div class="section-top"><div><label>01 / THE SOUND</label><h2>صدای <em>بهنیا</em></h2></div><p>آهنگ‌ها را انتخاب کن،<br>صدا را بلند کن.</p></div>
+<div class="music-grid"><div class="album-art"><div class="album-photo"></div><div class="album-vignette"></div><div class="album-stamp">B<br><small>BEHNIA</small></div><div class="album-caption"><small>THE NEXT TRACK</small><b>YOUR NEW<br>FAVORITE SOUND.</b></div><div class="album-orbit"></div></div>
+<div class="track-area"><div class="track-heading"><span>TRACKLIST</span><span id="trackCount">00 TRACKS</span></div><div id="trackList"><div class="empty"><b>آماده برای انتشار</b><span>فایل‌های MP3 را اضافه کن تا اینجا نمایش داده شوند.</span></div></div><div class="add-hint">برای افزودن آهنگ، فایل MP3 را در <code>assets/music</code> بگذار و فهرست <code>script.js</code> را تکمیل کن.</div></div></div>
+<div class="player"><div class="now"><div class="cover-mini">B</div><div><b id="nowTitle">BEHNIA — SELECT A TRACK</b><small>NOW PLAYING</small></div></div><div class="controls"><div class="buttons"><button id="prev" aria-label="قبلی">⏮</button><button id="play" class="play" aria-label="پخش">▶</button><button id="next" aria-label="بعدی">⏭</button></div><div class="timeline"><span id="elapsed">00:00</span><input id="seek" type="range" min="0" max="100" value="0"><span id="total">00:00</span></div></div><div class="vol">♫ <input id="volume" type="range" min="0" max="1" step=".01" value=".8"></div><audio id="audio"></audio></div>
+</section>
+<section class="about section" id="about"><div class="about-image"><img src="assets/behnia-stage.jpg" alt="بهنیا"><span class="image-label">BEHNIA / LIVE ENERGY</span><b class="image-number">B.</b></div><div class="about-text"><label>02 / THE ARTIST</label><h2>این فقط<br>موسیقی <em>نیست.</em></h2><p>اینجا خانه رسمی موسیقی بهنیاست؛ جایی برای شنیدن آثار، دنبال‌کردن مسیر هنری و تجربه لحظه‌هایی که با صدا ساخته می‌شوند.</p><p class="muted">این متن و اطلاعات هنرمند را می‌توانیم با بیوگرافی واقعی، سبک موسیقی و لینک شبکه‌های اجتماعی جایگزین کنیم.</p><a href="#visuals" class="line-link">دیدن گالری <b>←</b></a></div></section>
+<section class="visuals section" id="visuals"><div class="section-top"><div><label>03 / THE VISUALS</label><h2>فراتر از <em>صدا</em></h2></div><p>لحظه‌هایی از دنیای<br>بهنیا.</p></div><div class="visual-grid"><div class="visual-card big"><img src="assets/behnia-stage.jpg" alt="بهنیا روی صحنه"><span>01 — ON STAGE</span></div><div class="visual-card quote"><span>“</span><b>FEEL<br>THE<br>MUSIC<span class="red">.</span></b><small>BEHNIA / OFFICIAL</small></div><div class="visual-card small"><img src="assets/behnia-stage.jpg" alt="پرتره هنرمند"><span>02 — THE ARTIST</span></div></div></section>
+<section class="final-cta"><div class="pulse"></div><label>THIS IS JUST THE BEGINNING</label><h2>صداتو <em>بلند کن.</em></h2><a href="#music">LISTEN NOW ↗</a></section>
+</main>
+<footer><a class="logo" href="#home"><b>B</b><span>BEHNIA<span class="red">.</span></span></a><span>© <span id="year"></span> BEHNIA — ALL RIGHTS RESERVED</span><a href="#home">BACK TO TOP ↑</a></footer>
+<script src="script.js"></script></body></html>
